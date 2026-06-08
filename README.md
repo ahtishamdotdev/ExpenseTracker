@@ -37,7 +37,7 @@ Expense Tracker/
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/expense-tracker.git
+git clone https://github.com/your-username/ExpenseTracker.git
 cd expense-tracker
 ```
 
